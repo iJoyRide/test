@@ -1,0 +1,11 @@
+[project]
+name = "test"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "docling>=2.48.0",
+    "ollama>=0.5.3",
+    "pymupdf>=1.26.4",
+]
